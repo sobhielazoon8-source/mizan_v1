@@ -52,11 +52,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "1. FC Union Berlin",
-  "logged_at": "2026-11-28T00:38Z",
+  "logged_at": "2026-11-28T17:07Z",
   "md": 12,
-  "pa": 0.2987,
-  "pd": 0.2604,
-  "ph": 0.4409,
+  "pa": 0.307,
+  "pd": 0.2646,
+  "ph": 0.4284,
   "shown": "1-0"
  },
  "1. FC Union Berlin|RB Leipzig": {
@@ -244,11 +244,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "FC Augsburg",
-  "logged_at": "2026-11-28T00:38Z",
+  "logged_at": "2026-11-28T17:07Z",
   "md": 12,
-  "pa": 0.2602,
-  "pd": 0.241,
-  "ph": 0.4988,
+  "pa": 0.2774,
+  "pd": 0.2432,
+  "ph": 0.4794,
   "shown": "2-1"
  },
  "FC Augsburg|1. FC Union Berlin": {
@@ -316,11 +316,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "FC Bayern München",
-  "logged_at": "2026-11-28T00:38Z",
+  "logged_at": "2026-11-28T17:07Z",
   "md": 12,
-  "pa": 0.0427,
-  "pd": 0.0797,
-  "ph": 0.8777,
+  "pa": 0.05,
+  "pd": 0.089,
+  "ph": 0.861,
   "shown": "3-0"
  },
  "FC Schalke 04|Borussia Dortmund": {
@@ -328,12 +328,12 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "FC Schalke 04",
-  "logged_at": "2026-11-28T00:38Z",
+  "logged_at": "2026-11-28T17:07Z",
   "md": 12,
-  "pa": 0.6355,
-  "pd": 0.2103,
-  "ph": 0.1542,
-  "shown": "0-1"
+  "pa": 0.6646,
+  "pd": 0.1957,
+  "ph": 0.1397,
+  "shown": "0-2"
  },
  "FC Schalke 04|RB Leipzig": {
   "away": "RB Leipzig",
@@ -388,11 +388,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "RB Leipzig",
-  "logged_at": "2026-11-28T00:38Z",
+  "logged_at": "2026-11-28T17:07Z",
   "md": 12,
-  "pa": 0.1667,
-  "pd": 0.1906,
-  "ph": 0.6427,
+  "pa": 0.1682,
+  "pd": 0.1916,
+  "ph": 0.6403,
   "shown": "2-1"
  },
  "RB Leipzig|FC Augsburg": {
@@ -532,11 +532,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "SV 07 Elversberg",
-  "logged_at": "2026-11-28T00:38Z",
+  "logged_at": "2026-11-28T17:07Z",
   "md": 12,
-  "pa": 0.4411,
-  "pd": 0.245,
-  "ph": 0.3139,
+  "pa": 0.4635,
+  "pd": 0.2409,
+  "ph": 0.2956,
   "shown": "1-2"
  },
  "SV Werder Bremen|Borussia Mönchengladbach": {
