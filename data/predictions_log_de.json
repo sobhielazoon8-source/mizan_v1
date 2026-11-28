@@ -220,11 +220,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "Eintracht Frankfurt",
-  "logged_at": "2026-11-28T00:38Z",
+  "logged_at": "2026-11-28T22:46Z",
   "md": 12,
-  "pa": 0.269,
-  "pd": 0.2297,
-  "ph": 0.5013,
+  "pa": 0.2657,
+  "pd": 0.2289,
+  "ph": 0.5054,
   "shown": "2-1"
  },
  "Eintracht Frankfurt|TSG 1899 Hoffenheim": {
@@ -532,11 +532,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "SV 07 Elversberg",
-  "logged_at": "2026-11-28T17:07Z",
+  "logged_at": "2026-11-28T22:46Z",
   "md": 12,
-  "pa": 0.4635,
-  "pd": 0.2409,
-  "ph": 0.2956,
+  "pa": 0.4597,
+  "pd": 0.2413,
+  "ph": 0.299,
   "shown": "1-2"
  },
  "SV Werder Bremen|Borussia Mönchengladbach": {
