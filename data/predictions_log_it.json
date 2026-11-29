@@ -35,6 +35,18 @@
   "ph": 0.6262,
   "shown": "2-1"
  },
+ "AC Milan|Parma Calcio 1913": {
+  "away": "Parma Calcio 1913",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "AC Milan",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.0919,
+  "pd": 0.1724,
+  "ph": 0.7357,
+  "shown": "2-0"
+ },
  "AC Monza|ACF Fiorentina": {
   "away": "ACF Fiorentina",
   "date": "2026-11-23",
@@ -59,6 +71,18 @@
   "ph": 0.1999,
   "shown": "1-2"
  },
+ "AC Monza|Como 1907": {
+  "away": "Como 1907",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "AC Monza",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.6832,
+  "pd": 0.1956,
+  "ph": 0.1212,
+  "shown": "0-2"
+ },
  "AC Monza|SSC Napoli": {
   "away": "SSC Napoli",
   "date": "2026-10-28",
@@ -82,6 +106,18 @@
   "pd": 0.2776,
   "ph": 0.293,
   "shown": "0-1"
+ },
+ "ACF Fiorentina|Cagliari Calcio": {
+  "away": "Cagliari Calcio",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "ACF Fiorentina",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.2752,
+  "pd": 0.2794,
+  "ph": 0.4455,
+  "shown": "1-0"
  },
  "ACF Fiorentina|Juventus FC": {
   "away": "Juventus FC",
@@ -178,6 +214,18 @@
   "pd": 0.1873,
   "ph": 0.6932,
   "shown": "2-0"
+ },
+ "Bologna FC 1909|AS Roma": {
+  "away": "AS Roma",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "Bologna FC 1909",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.5637,
+  "pd": 0.2433,
+  "ph": 0.193,
+  "shown": "1-2"
  },
  "Bologna FC 1909|Udinese Calcio": {
   "away": "Udinese Calcio",
@@ -311,6 +359,18 @@
   "ph": 0.774,
   "shown": "2-0"
  },
+ "Frosinone Calcio|FC Internazionale Milano": {
+  "away": "FC Internazionale Milano",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "Frosinone Calcio",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.6829,
+  "pd": 0.1832,
+  "ph": 0.134,
+  "shown": "1-3"
+ },
  "Frosinone Calcio|Parma Calcio 1913": {
   "away": "Parma Calcio 1913",
   "date": "2026-11-29",
@@ -371,6 +431,18 @@
   "ph": 0.2129,
   "shown": "0-1"
  },
+ "Genoa CFC|Torino FC": {
+  "away": "Torino FC",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "Genoa CFC",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.2776,
+  "pd": 0.2862,
+  "ph": 0.4362,
+  "shown": "1-0"
+ },
  "Genoa CFC|Venezia FC": {
   "away": "Venezia FC",
   "date": "2026-10-25",
@@ -394,6 +466,18 @@
   "pd": 0.2942,
   "ph": 0.3682,
   "shown": "1-1"
+ },
+ "Juventus FC|Udinese Calcio": {
+  "away": "Udinese Calcio",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "Juventus FC",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.1225,
+  "pd": 0.2001,
+  "ph": 0.6774,
+  "shown": "2-0"
  },
  "Juventus FC|Venezia FC": {
   "away": "Venezia FC",
@@ -442,6 +526,18 @@
   "pd": 0.3028,
   "ph": 0.3576,
   "shown": "1-1"
+ },
+ "SS Lazio|Atalanta BC": {
+  "away": "Atalanta BC",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "SS Lazio",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.2072,
+  "pd": 0.2467,
+  "ph": 0.546,
+  "shown": "2-1"
  },
  "SS Lazio|Cagliari Calcio": {
   "away": "Cagliari Calcio",
@@ -513,6 +609,18 @@
   "pa": 0.1439,
   "pd": 0.2167,
   "ph": 0.6394,
+  "shown": "2-0"
+ },
+ "SSC Napoli|US Lecce": {
+  "away": "US Lecce",
+  "date": "2026-12-06",
+  "flag": false,
+  "home": "SSC Napoli",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.0943,
+  "pd": 0.1821,
+  "ph": 0.7236,
   "shown": "2-0"
  },
  "Torino FC|Como 1907": {
@@ -694,6 +802,18 @@
   "pd": 0.1226,
   "ph": 0.0635,
   "shown": "0-2"
+ },
+ "Venezia FC|US Sassuolo Calcio": {
+  "away": "US Sassuolo Calcio",
+  "date": "2026-12-06",
+  "flag": true,
+  "home": "Venezia FC",
+  "logged_at": "2026-11-29T03:20Z",
+  "md": 14,
+  "pa": 0.3597,
+  "pd": 0.2849,
+  "ph": 0.3554,
+  "shown": "1-1"
  },
  "Venezia FC|Udinese Calcio": {
   "away": "Udinese Calcio",
