@@ -232,11 +232,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "Lille OSC",
-  "logged_at": "2026-11-28T22:46Z",
+  "logged_at": "2026-11-29T20:47Z",
   "md": 13,
-  "pa": 0.1501,
-  "pd": 0.2116,
-  "ph": 0.6383,
+  "pa": 0.1438,
+  "pd": 0.2079,
+  "ph": 0.6483,
   "shown": "1-0"
  },
  "Lille OSC|Olympique Lyonnais": {
@@ -352,11 +352,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "Olympique de Marseille",
-  "logged_at": "2026-11-28T22:46Z",
+  "logged_at": "2026-11-29T20:47Z",
   "md": 13,
-  "pa": 0.2032,
-  "pd": 0.2153,
-  "ph": 0.5815,
+  "pa": 0.1946,
+  "pd": 0.212,
+  "ph": 0.5933,
   "shown": "2-1"
  },
  "Olympique de Marseille|Toulouse FC": {
@@ -580,11 +580,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "Stade Rennais FC 1901",
-  "logged_at": "2026-11-28T00:39Z",
+  "logged_at": "2026-11-29T20:47Z",
   "md": 13,
-  "pa": 0.2496,
-  "pd": 0.2292,
-  "ph": 0.5212,
+  "pa": 0.255,
+  "pd": 0.2298,
+  "ph": 0.5152,
   "shown": "2-1"
  },
  "Toulouse FC|ES Troyes AC": {
@@ -604,11 +604,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "Toulouse FC",
-  "logged_at": "2026-11-28T22:46Z",
+  "logged_at": "2026-11-29T20:47Z",
   "md": 13,
-  "pa": 0.5334,
-  "pd": 0.2361,
-  "ph": 0.2305,
+  "pa": 0.5278,
+  "pd": 0.2367,
+  "ph": 0.2354,
   "shown": "0-1"
  },
  "Toulouse FC|RC Strasbourg Alsace": {
