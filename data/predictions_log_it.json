@@ -76,11 +76,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "AC Monza",
-  "logged_at": "2026-11-29T03:20Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 14,
-  "pa": 0.6832,
-  "pd": 0.1956,
-  "ph": 0.1212,
+  "pa": 0.7078,
+  "pd": 0.184,
+  "ph": 0.1083,
   "shown": "0-2"
  },
  "AC Monza|SSC Napoli": {
@@ -112,11 +112,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "ACF Fiorentina",
-  "logged_at": "2026-11-29T03:20Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 14,
-  "pa": 0.2752,
-  "pd": 0.2794,
-  "ph": 0.4455,
+  "pa": 0.2835,
+  "pd": 0.2837,
+  "ph": 0.4328,
   "shown": "1-0"
  },
  "ACF Fiorentina|Juventus FC": {
@@ -220,11 +220,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Bologna FC 1909",
-  "logged_at": "2026-11-29T03:20Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 14,
-  "pa": 0.5637,
-  "pd": 0.2433,
-  "ph": 0.193,
+  "pa": 0.5687,
+  "pd": 0.2422,
+  "ph": 0.1892,
   "shown": "1-2"
  },
  "Bologna FC 1909|Udinese Calcio": {
@@ -472,12 +472,12 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Juventus FC",
-  "logged_at": "2026-11-29T03:20Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 14,
-  "pa": 0.1225,
-  "pd": 0.2001,
-  "ph": 0.6774,
-  "shown": "2-0"
+  "pa": 0.1392,
+  "pd": 0.2159,
+  "ph": 0.6449,
+  "shown": "1-0"
  },
  "Juventus FC|Venezia FC": {
   "away": "Venezia FC",
@@ -616,12 +616,12 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "SSC Napoli",
-  "logged_at": "2026-11-29T03:20Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 14,
-  "pa": 0.0943,
-  "pd": 0.1821,
-  "ph": 0.7236,
-  "shown": "2-0"
+  "pa": 0.0982,
+  "pd": 0.1901,
+  "ph": 0.7117,
+  "shown": "1-0"
  },
  "Torino FC|Como 1907": {
   "away": "Como 1907",
@@ -808,11 +808,11 @@
   "date": "2026-12-06",
   "flag": true,
   "home": "Venezia FC",
-  "logged_at": "2026-11-29T03:20Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 14,
-  "pa": 0.3597,
-  "pd": 0.2849,
-  "ph": 0.3554,
+  "pa": 0.3653,
+  "pd": 0.2883,
+  "ph": 0.3463,
   "shown": "1-1"
  },
  "Venezia FC|Udinese Calcio": {

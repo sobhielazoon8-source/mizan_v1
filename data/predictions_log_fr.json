@@ -52,11 +52,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "AS Monaco FC",
-  "logged_at": "2026-11-28T22:46Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 13,
-  "pa": 0.1055,
-  "pd": 0.1622,
-  "ph": 0.7323,
+  "pa": 0.0976,
+  "pd": 0.1537,
+  "ph": 0.7487,
   "shown": "2-0"
  },
  "AS Monaco FC|Lille OSC": {
@@ -136,11 +136,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "ES Troyes AC",
-  "logged_at": "2026-11-28T22:46Z",
+  "logged_at": "2026-11-30T02:16Z",
   "md": 13,
-  "pa": 0.5232,
-  "pd": 0.2419,
-  "ph": 0.2349,
+  "pa": 0.5052,
+  "pd": 0.2457,
+  "ph": 0.2492,
   "shown": "0-1"
  },
  "FC Lorient|Stade Brestois 29": {

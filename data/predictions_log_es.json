@@ -616,11 +616,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Sevilla FC",
-  "logged_at": "2026-11-29T20:46Z",
+  "logged_at": "2026-11-30T02:15Z",
   "md": 15,
-  "pa": 0.1999,
-  "pd": 0.2287,
-  "ph": 0.5714,
+  "pa": 0.1869,
+  "pd": 0.2199,
+  "ph": 0.5931,
   "shown": "1-0"
  },
  "Sevilla FC|Real Betis": {
@@ -700,11 +700,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Villarreal CF",
-  "logged_at": "2026-11-29T20:46Z",
+  "logged_at": "2026-11-30T02:15Z",
   "md": 15,
-  "pa": 0.1921,
-  "pd": 0.2079,
-  "ph": 0.6001,
+  "pa": 0.1783,
+  "pd": 0.1992,
+  "ph": 0.6225,
   "shown": "2-1"
  }
 }
