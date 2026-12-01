@@ -172,11 +172,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Deportivo Alavés",
-  "logged_at": "2026-11-29T20:46Z",
+  "logged_at": "2026-12-01T01:12Z",
   "md": 15,
-  "pa": 0.2506,
-  "pd": 0.26,
-  "ph": 0.4894,
+  "pa": 0.2483,
+  "pd": 0.2611,
+  "ph": 0.4907,
   "shown": "1-0"
  },
  "Deportivo La Coruña|CA Osasuna": {
@@ -340,11 +340,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Getafe CF",
-  "logged_at": "2026-11-29T20:46Z",
+  "logged_at": "2026-12-01T01:12Z",
   "md": 15,
-  "pa": 0.2922,
-  "pd": 0.2898,
-  "ph": 0.4181,
+  "pa": 0.2894,
+  "pd": 0.2913,
+  "ph": 0.4193,
   "shown": "1-0"
  },
  "Levante UD|Atlético Madrid": {
