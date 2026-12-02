@@ -1,4 +1,16 @@
 {
+ "AS Roma|Sporting CP": {
+  "away": "Sporting CP",
+  "date": "2026-12-08",
+  "flag": true,
+  "home": "AS Roma",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.3468,
+  "pd": 0.2506,
+  "ph": 0.4026,
+  "shown": "1-1"
+ },
  "Arsenal FC|Borussia Dortmund": {
   "away": "Borussia Dortmund",
   "date": "2026-11-24",
@@ -10,6 +22,18 @@
   "pd": 0.1863,
   "ph": 0.6873,
   "shown": "2-0"
+ },
+ "Aston Villa FC|Paris Saint-Germain FC": {
+  "away": "Paris Saint-Germain FC",
+  "date": "2026-12-08",
+  "flag": false,
+  "home": "Aston Villa FC",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.6012,
+  "pd": 0.1959,
+  "ph": 0.2028,
+  "shown": "1-2"
  },
  "Atlético Madrid|FC Bayern München": {
   "away": "FC Bayern München",
@@ -106,6 +130,30 @@
   "pd": 0.1994,
   "ph": 0.5438,
   "shown": "2-1"
+ },
+ "FC Barcelona|Manchester City FC": {
+  "away": "Manchester City FC",
+  "date": "2026-12-08",
+  "flag": false,
+  "home": "FC Barcelona",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.1829,
+  "pd": 0.1746,
+  "ph": 0.6425,
+  "shown": "3-1"
+ },
+ "FC Bayern München|Slavia Prague": {
+  "away": "Slavia Prague",
+  "date": "2026-12-08",
+  "flag": false,
+  "home": "FC Bayern München",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.0346,
+  "pd": 0.0672,
+  "ph": 0.8981,
+  "shown": "4-0"
  },
  "FC Internazionale Milano|VfB Stuttgart": {
   "away": "VfB Stuttgart",
@@ -239,6 +287,30 @@
   "ph": 0.4019,
   "shown": "2-1"
  },
+ "Manchester United FC|RB Leipzig": {
+  "away": "RB Leipzig",
+  "date": "2026-12-08",
+  "flag": false,
+  "home": "Manchester United FC",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.2503,
+  "pd": 0.2148,
+  "ph": 0.5349,
+  "shown": "2-1"
+ },
+ "PAE AEK|Galatasaray": {
+  "away": "Galatasaray",
+  "date": "2026-12-08",
+  "flag": true,
+  "home": "PAE AEK",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.3807,
+  "pd": 0.2579,
+  "ph": 0.3614,
+  "shown": "1-1"
+ },
  "PAE AEK|Real Madrid": {
   "away": "Real Madrid",
   "date": "2026-11-04",
@@ -322,6 +394,18 @@
   "pd": 0.147,
   "ph": 0.734,
   "shown": "3-1"
+ },
+ "SSC Napoli|Club Brugge": {
+  "away": "Club Brugge",
+  "date": "2026-12-08",
+  "flag": false,
+  "home": "SSC Napoli",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.3578,
+  "pd": 0.2279,
+  "ph": 0.4143,
+  "shown": "2-1"
  },
  "Sabah FK|FC Barcelona": {
   "away": "FC Barcelona",
@@ -407,6 +491,18 @@
   "ph": 0.5743,
   "shown": "2-1"
  },
+ "Viking FK|Feyenoord": {
+  "away": "Feyenoord",
+  "date": "2026-12-08",
+  "flag": false,
+  "home": "Viking FK",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.2366,
+  "pd": 0.2208,
+  "ph": 0.5426,
+  "shown": "2-1"
+ },
  "Viking FK|Sabah FK": {
   "away": "Sabah FK",
   "date": "2026-11-04",
@@ -430,5 +526,17 @@
   "pd": 0.1166,
   "ph": 0.0818,
   "shown": "1-3"
+ },
+ "Villarreal CF|Sabah FK": {
+  "away": "Sabah FK",
+  "date": "2026-12-08",
+  "flag": false,
+  "home": "Villarreal CF",
+  "logged_at": "2026-12-02T13:58Z",
+  "md": 6,
+  "pa": 0.2878,
+  "pd": 0.2385,
+  "ph": 0.4736,
+  "shown": "2-1"
  }
 }
