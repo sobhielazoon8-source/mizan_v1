@@ -28,11 +28,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Athletic Club",
-  "logged_at": "2026-11-29T20:46Z",
+  "logged_at": "2026-12-03T16:38Z",
   "md": 15,
-  "pa": 0.5299,
-  "pd": 0.2393,
-  "ph": 0.2309,
+  "pa": 0.5466,
+  "pd": 0.2345,
+  "ph": 0.2189,
   "shown": "0-1"
  },
  "Athletic Club|Real Sociedad": {
@@ -76,11 +76,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Atlético Madrid",
-  "logged_at": "2026-11-29T20:46Z",
+  "logged_at": "2026-12-03T16:38Z",
   "md": 15,
-  "pa": 0.1907,
-  "pd": 0.2206,
-  "ph": 0.5887,
+  "pa": 0.1908,
+  "pd": 0.2217,
+  "ph": 0.5874,
   "shown": "1-0"
  },
  "CA Osasuna|Athletic Club": {
@@ -268,11 +268,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "FC Barcelona",
-  "logged_at": "2026-11-29T20:46Z",
+  "logged_at": "2026-12-03T16:38Z",
   "md": 15,
-  "pa": 0.0589,
-  "pd": 0.1002,
-  "ph": 0.8409,
+  "pa": 0.0594,
+  "pd": 0.1009,
+  "ph": 0.8397,
   "shown": "3-0"
  },
  "FC Barcelona|Deportivo Alavés": {
@@ -700,11 +700,11 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Villarreal CF",
-  "logged_at": "2026-11-30T02:15Z",
+  "logged_at": "2026-12-03T16:38Z",
   "md": 15,
-  "pa": 0.1783,
-  "pd": 0.1992,
-  "ph": 0.6225,
+  "pa": 0.1673,
+  "pd": 0.1931,
+  "ph": 0.6396,
   "shown": "2-1"
  }
 }

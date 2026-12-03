@@ -23,6 +23,18 @@
   "ph": 0.6873,
   "shown": "2-0"
  },
+ "Arsenal FC|Real Madrid": {
+  "away": "Real Madrid",
+  "date": "2026-12-09",
+  "flag": false,
+  "home": "Arsenal FC",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.2642,
+  "pd": 0.2342,
+  "ph": 0.5016,
+  "shown": "2-1"
+ },
  "Aston Villa FC|Paris Saint-Germain FC": {
   "away": "Paris Saint-Germain FC",
   "date": "2026-12-08",
@@ -82,6 +94,18 @@
   "pd": 0.2196,
   "ph": 0.52,
   "shown": "2-1"
+ },
+ "Borussia Dortmund|FC Internazionale Milano": {
+  "away": "FC Internazionale Milano",
+  "date": "2026-12-09",
+  "flag": true,
+  "home": "Borussia Dortmund",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.3574,
+  "pd": 0.2521,
+  "ph": 0.3905,
+  "shown": "1-1"
  },
  "Borussia Dortmund|Real Betis": {
   "away": "Real Betis",
@@ -239,6 +263,18 @@
   "ph": 0.3974,
   "shown": "2-1"
  },
+ "LASK Linz|Fenerbahçe": {
+  "away": "Fenerbahçe",
+  "date": "2026-12-09",
+  "flag": false,
+  "home": "LASK Linz",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.2852,
+  "pd": 0.238,
+  "ph": 0.4769,
+  "shown": "2-1"
+ },
  "LASK Linz|Slovan Bratislava": {
   "away": "Slovan Bratislava",
   "date": "2026-11-03",
@@ -262,6 +298,18 @@
   "pd": 0.1574,
   "ph": 0.1287,
   "shown": "1-3"
+ },
+ "Liverpool FC|FC Porto": {
+  "away": "FC Porto",
+  "date": "2026-12-09",
+  "flag": false,
+  "home": "Liverpool FC",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.1583,
+  "pd": 0.1922,
+  "ph": 0.6495,
+  "shown": "2-1"
  },
  "Manchester City FC|SSC Napoli": {
   "away": "SSC Napoli",
@@ -323,6 +371,18 @@
   "ph": 0.1551,
   "shown": "1-2"
  },
+ "PSV Eindhoven|Atlético Madrid": {
+  "away": "Atlético Madrid",
+  "date": "2026-12-09",
+  "flag": false,
+  "home": "PSV Eindhoven",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.4951,
+  "pd": 0.2401,
+  "ph": 0.2648,
+  "shown": "1-2"
+ },
  "PSV Eindhoven|Club Brugge": {
   "away": "Club Brugge",
   "date": "2026-11-04",
@@ -371,6 +431,18 @@
   "ph": 0.6076,
   "shown": "2-1"
  },
+ "Racing Club de Lens|Bodø/Glimt": {
+  "away": "Bodø/Glimt",
+  "date": "2026-12-09",
+  "flag": false,
+  "home": "Racing Club de Lens",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.5573,
+  "pd": 0.2188,
+  "ph": 0.2239,
+  "shown": "1-2"
+ },
  "Racing Club de Lens|Como 1907": {
   "away": "Como 1907",
   "date": "2026-11-04",
@@ -381,6 +453,18 @@
   "pa": 0.4456,
   "pd": 0.2427,
   "ph": 0.3117,
+  "shown": "1-2"
+ },
+ "Real Betis|Como 1907": {
+  "away": "Como 1907",
+  "date": "2026-12-09",
+  "flag": false,
+  "home": "Real Betis",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.4063,
+  "pd": 0.2395,
+  "ph": 0.3542,
   "shown": "1-2"
  },
  "Real Madrid|PSV Eindhoven": {
@@ -479,6 +563,18 @@
   "ph": 0.182,
   "shown": "1-2"
  },
+ "Slovan Bratislava|Shakhtar Donetsk": {
+  "away": "Shakhtar Donetsk",
+  "date": "2026-12-09",
+  "flag": false,
+  "home": "Slovan Bratislava",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.5066,
+  "pd": 0.2421,
+  "ph": 0.2514,
+  "shown": "0-1"
+ },
  "Sporting CP|Manchester United FC": {
   "away": "Manchester United FC",
   "date": "2026-11-25",
@@ -490,6 +586,18 @@
   "pd": 0.2142,
   "ph": 0.5743,
   "shown": "2-1"
+ },
+ "VfB Stuttgart|Lille OSC": {
+  "away": "Lille OSC",
+  "date": "2026-12-09",
+  "flag": true,
+  "home": "VfB Stuttgart",
+  "logged_at": "2026-12-03T16:40Z",
+  "md": 6,
+  "pa": 0.3558,
+  "pd": 0.2536,
+  "ph": 0.3906,
+  "shown": "1-1"
  },
  "Viking FK|Feyenoord": {
   "away": "Feyenoord",
