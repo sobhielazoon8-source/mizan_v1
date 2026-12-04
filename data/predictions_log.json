@@ -376,11 +376,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "Everton FC",
-  "logged_at": "2026-12-03T16:38Z",
+  "logged_at": "2026-12-04T09:43Z",
   "md": 14,
-  "pa": 0.2676,
-  "pd": 0.2703,
-  "ph": 0.4621,
+  "pa": 0.2694,
+  "pd": 0.271,
+  "ph": 0.4596,
   "shown": "1-0"
  },
  "Everton FC|Liverpool FC": {
@@ -784,11 +784,11 @@
   "date": "2026-12-05",
   "flag": false,
   "home": "Tottenham Hotspur FC",
-  "logged_at": "2026-12-03T16:38Z",
+  "logged_at": "2026-12-04T09:43Z",
   "md": 14,
-  "pa": 0.523,
-  "pd": 0.2521,
-  "ph": 0.225,
+  "pa": 0.525,
+  "pd": 0.2517,
+  "ph": 0.2233,
   "shown": "0-1"
  },
  "Tottenham Hotspur FC|Crystal Palace FC": {
