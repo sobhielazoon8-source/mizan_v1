@@ -40,11 +40,11 @@
   "date": "2026-12-12",
   "flag": true,
   "home": "AJ Auxerre",
-  "logged_at": "2026-12-05T03:01Z",
+  "logged_at": "2026-12-05T19:35Z",
   "md": 14,
-  "pa": 0.361,
-  "pd": 0.267,
-  "ph": 0.372,
+  "pa": 0.355,
+  "pd": 0.2672,
+  "ph": 0.3778,
   "shown": "1-1"
  },
  "AS Monaco FC|AJ Auxerre": {
@@ -172,11 +172,11 @@
   "date": "2026-12-12",
   "flag": true,
   "home": "FC Lorient",
-  "logged_at": "2026-12-05T03:01Z",
+  "logged_at": "2026-12-05T19:35Z",
   "md": 14,
-  "pa": 0.3808,
-  "pd": 0.2831,
-  "ph": 0.3361,
+  "pa": 0.3749,
+  "pd": 0.2838,
+  "ph": 0.3413,
   "shown": "1-1"
  },
  "FC Lorient|Stade Brestois 29": {
