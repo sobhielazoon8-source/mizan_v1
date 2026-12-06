@@ -460,11 +460,11 @@
   "date": "2026-12-12",
   "flag": true,
   "home": "Fulham FC",
-  "logged_at": "2026-12-05T19:34Z",
+  "logged_at": "2026-12-06T01:13Z",
   "md": 15,
   "pa": 0.3713,
-  "pd": 0.2691,
-  "ph": 0.3596,
+  "pd": 0.2698,
+  "ph": 0.3589,
   "shown": "1-1"
  },
  "Fulham FC|Newcastle United FC": {
@@ -688,11 +688,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Manchester City FC",
-  "logged_at": "2026-12-05T19:34Z",
+  "logged_at": "2026-12-06T01:13Z",
   "md": 15,
-  "pa": 0.145,
-  "pd": 0.184,
-  "ph": 0.6711,
+  "pa": 0.1453,
+  "pd": 0.1848,
+  "ph": 0.6699,
   "shown": "2-1"
  },
  "Manchester City FC|Fulham FC": {

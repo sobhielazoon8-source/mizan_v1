@@ -76,12 +76,24 @@
   "date": "2026-12-06",
   "flag": false,
   "home": "Atlético Madrid",
-  "logged_at": "2026-12-03T16:38Z",
+  "logged_at": "2026-12-06T01:13Z",
   "md": 15,
-  "pa": 0.1908,
+  "pa": 0.1907,
   "pd": 0.2217,
-  "ph": 0.5874,
+  "ph": 0.5875,
   "shown": "1-0"
+ },
+ "Atlético Madrid|Valencia CF": {
+  "away": "Valencia CF",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Atlético Madrid",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.1171,
+  "pd": 0.1791,
+  "ph": 0.7038,
+  "shown": "2-0"
  },
  "CA Osasuna|Athletic Club": {
   "away": "Athletic Club",
@@ -179,6 +191,18 @@
   "ph": 0.4907,
   "shown": "1-0"
  },
+ "Deportivo La Coruña|Athletic Club": {
+  "away": "Athletic Club",
+  "date": "2026-12-13",
+  "flag": true,
+  "home": "Deportivo La Coruña",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.3388,
+  "pd": 0.2645,
+  "ph": 0.3967,
+  "shown": "1-1"
+ },
  "Deportivo La Coruña|CA Osasuna": {
   "away": "CA Osasuna",
   "date": "2026-11-01",
@@ -227,6 +251,18 @@
   "ph": 0.3343,
   "shown": "1-1"
  },
+ "Elche CF|Sevilla FC": {
+  "away": "Sevilla FC",
+  "date": "2026-12-13",
+  "flag": true,
+  "home": "Elche CF",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.3121,
+  "pd": 0.2567,
+  "ph": 0.4312,
+  "shown": "1-1"
+ },
  "Elche CF|Valencia CF": {
   "away": "Valencia CF",
   "date": "2026-11-01",
@@ -237,6 +273,18 @@
   "pa": 0.2634,
   "pd": 0.254,
   "ph": 0.4826,
+  "shown": "1-0"
+ },
+ "Espanyol|Celta Vigo": {
+  "away": "Celta Vigo",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Espanyol",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.3006,
+  "pd": 0.2744,
+  "ph": 0.425,
   "shown": "1-0"
  },
  "Espanyol|Deportivo La Coruña": {
@@ -359,6 +407,18 @@
   "ph": 0.2728,
   "shown": "1-2"
  },
+ "Levante UD|Deportivo Alavés": {
+  "away": "Deportivo Alavés",
+  "date": "2026-12-13",
+  "flag": true,
+  "home": "Levante UD",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.3185,
+  "pd": 0.2573,
+  "ph": 0.4242,
+  "shown": "1-1"
+ },
  "Levante UD|Elche CF": {
   "away": "Elche CF",
   "date": "2026-11-22",
@@ -394,6 +454,18 @@
   "pd": 0.2748,
   "ph": 0.329,
   "shown": "1-1"
+ },
+ "Málaga CF|FC Barcelona": {
+  "away": "FC Barcelona",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Málaga CF",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.7991,
+  "pd": 0.1218,
+  "ph": 0.0791,
+  "shown": "0-3"
  },
  "Málaga CF|Racing Santander": {
   "away": "Racing Santander",
@@ -515,6 +587,18 @@
   "ph": 0.6775,
   "shown": "2-0"
  },
+ "Real Betis|Racing Santander": {
+  "away": "Racing Santander",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Real Betis",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.1691,
+  "pd": 0.1998,
+  "ph": 0.6311,
+  "shown": "2-1"
+ },
  "Real Betis|Rayo Vallecano": {
   "away": "Rayo Vallecano",
   "date": "2026-11-29",
@@ -526,6 +610,18 @@
   "pd": 0.2188,
   "ph": 0.6048,
   "shown": "1-0"
+ },
+ "Real Madrid|CA Osasuna": {
+  "away": "CA Osasuna",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Real Madrid",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.0689,
+  "pd": 0.1214,
+  "ph": 0.8098,
+  "shown": "2-0"
  },
  "Real Madrid|Celta Vigo": {
   "away": "Celta Vigo",
@@ -550,6 +646,18 @@
   "pd": 0.1355,
   "ph": 0.7838,
   "shown": "2-0"
+ },
+ "Real Sociedad|Getafe CF": {
+  "away": "Getafe CF",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Real Sociedad",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.2423,
+  "pd": 0.2534,
+  "ph": 0.5043,
+  "shown": "1-0"
  },
  "Real Sociedad|Levante UD": {
   "away": "Levante UD",
@@ -693,6 +801,18 @@
   "pa": 0.1702,
   "pd": 0.2272,
   "ph": 0.6026,
+  "shown": "1-0"
+ },
+ "Villarreal CF|Rayo Vallecano": {
+  "away": "Rayo Vallecano",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Villarreal CF",
+  "logged_at": "2026-12-06T01:13Z",
+  "md": 16,
+  "pa": 0.1778,
+  "pd": 0.217,
+  "ph": 0.6052,
   "shown": "1-0"
  },
  "Villarreal CF|Real Sociedad": {
