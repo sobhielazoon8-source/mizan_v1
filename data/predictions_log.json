@@ -220,11 +220,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Brighton & Hove Albion FC",
-  "logged_at": "2026-12-05T19:34Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 15,
-  "pa": 0.1831,
-  "pd": 0.233,
-  "ph": 0.5839,
+  "pa": 0.1816,
+  "pd": 0.2306,
+  "ph": 0.5878,
   "shown": "1-0"
  },
  "Brighton & Hove Albion FC|Newcastle United FC": {
@@ -460,11 +460,11 @@
   "date": "2026-12-12",
   "flag": true,
   "home": "Fulham FC",
-  "logged_at": "2026-12-06T01:13Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 15,
-  "pa": 0.3713,
-  "pd": 0.2698,
-  "ph": 0.3589,
+  "pa": 0.37,
+  "pd": 0.2684,
+  "ph": 0.3617,
   "shown": "1-1"
  },
  "Fulham FC|Newcastle United FC": {
@@ -568,11 +568,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Ipswich Town FC",
-  "logged_at": "2026-12-05T19:34Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 15,
-  "pa": 0.4609,
-  "pd": 0.2468,
-  "ph": 0.2923,
+  "pa": 0.4459,
+  "pd": 0.25,
+  "ph": 0.3041,
   "shown": "1-2"
  },
  "Leeds United FC|Coventry City FC": {
@@ -880,11 +880,11 @@
   "date": "2026-12-12",
   "flag": true,
   "home": "Sunderland AFC",
-  "logged_at": "2026-12-05T19:34Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 15,
-  "pa": 0.3423,
-  "pd": 0.2793,
-  "ph": 0.3784,
+  "pa": 0.3298,
+  "pd": 0.28,
+  "ph": 0.3903,
   "shown": "1-1"
  },
  "Sunderland AFC|Tottenham Hotspur FC": {

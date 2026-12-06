@@ -196,12 +196,12 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Borussia Dortmund",
-  "logged_at": "2026-12-06T08:57Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 13,
-  "pa": 0.1503,
-  "pd": 0.19,
-  "ph": 0.6597,
-  "shown": "2-1"
+  "pa": 0.1505,
+  "pd": 0.1911,
+  "ph": 0.6584,
+  "shown": "2-0"
  },
  "Borussia Dortmund|SV 07 Elversberg": {
   "away": "SV 07 Elversberg",
@@ -436,11 +436,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Hamburger SV",
-  "logged_at": "2026-12-06T08:57Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 13,
-  "pa": 0.2344,
-  "pd": 0.2512,
-  "ph": 0.5145,
+  "pa": 0.2339,
+  "pd": 0.2524,
+  "ph": 0.5137,
   "shown": "1-0"
  },
  "RB Leipzig|1. FSV Mainz 05": {

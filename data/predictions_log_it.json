@@ -196,11 +196,11 @@
   "date": "2026-12-13",
   "flag": false,
   "home": "Atalanta BC",
-  "logged_at": "2026-12-06T01:13Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 15,
-  "pa": 0.2058,
-  "pd": 0.2546,
-  "ph": 0.5396,
+  "pa": 0.1993,
+  "pd": 0.2487,
+  "ph": 0.5519,
   "shown": "1-0"
  },
  "Atalanta BC|Parma Calcio 1913": {
@@ -400,11 +400,11 @@
   "date": "2026-12-13",
   "flag": false,
   "home": "FC Internazionale Milano",
-  "logged_at": "2026-12-06T01:13Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 15,
-  "pa": 0.0637,
-  "pd": 0.1173,
-  "ph": 0.819,
+  "pa": 0.0639,
+  "pd": 0.1169,
+  "ph": 0.8191,
   "shown": "3-0"
  },
  "Frosinone Calcio|FC Internazionale Milano": {
@@ -602,14 +602,14 @@
  "SS Lazio|AS Roma": {
   "away": "AS Roma",
   "date": "2026-12-13",
-  "flag": true,
+  "flag": false,
   "home": "SS Lazio",
-  "logged_at": "2026-12-06T01:13Z",
+  "logged_at": "2026-12-06T17:45Z",
   "md": 15,
-  "pa": 0.4179,
-  "pd": 0.2751,
-  "ph": 0.307,
-  "shown": "1-1"
+  "pa": 0.4251,
+  "pd": 0.2734,
+  "ph": 0.3014,
+  "shown": "1-2"
  },
  "SS Lazio|Atalanta BC": {
   "away": "Atalanta BC",
