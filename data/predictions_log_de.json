@@ -568,11 +568,11 @@
   "date": "2026-12-12",
   "flag": true,
   "home": "SC Paderborn 07",
-  "logged_at": "2026-12-05T03:00Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 13,
-  "pa": 0.3426,
-  "pd": 0.2578,
-  "ph": 0.3996,
+  "pa": 0.3585,
+  "pd": 0.256,
+  "ph": 0.3855,
   "shown": "1-1"
  },
  "SV 07 Elversberg|1. FSV Mainz 05": {
@@ -712,12 +712,12 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "VfB Stuttgart",
-  "logged_at": "2026-12-06T08:57Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 13,
-  "pa": 0.139,
-  "pd": 0.1827,
-  "ph": 0.6783,
-  "shown": "2-0"
+  "pa": 0.1473,
+  "pd": 0.1862,
+  "ph": 0.6665,
+  "shown": "2-1"
  },
  "VfB Stuttgart|Eintracht Frankfurt": {
   "away": "Eintracht Frankfurt",

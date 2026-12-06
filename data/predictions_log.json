@@ -52,11 +52,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Arsenal FC",
-  "logged_at": "2026-12-05T19:34Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 15,
-  "pa": 0.1482,
-  "pd": 0.2079,
-  "ph": 0.6439,
+  "pa": 0.1502,
+  "pd": 0.2096,
+  "ph": 0.6402,
   "shown": "1-0"
  },
  "Arsenal FC|Everton FC": {
@@ -532,11 +532,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Hull City AFC",
-  "logged_at": "2026-12-05T19:34Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 15,
-  "pa": 0.2742,
-  "pd": 0.2583,
-  "ph": 0.4675,
+  "pa": 0.277,
+  "pd": 0.2593,
+  "ph": 0.4637,
   "shown": "1-0"
  },
  "Ipswich Town FC|AFC Bournemouth": {

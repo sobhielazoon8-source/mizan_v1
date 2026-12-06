@@ -88,11 +88,11 @@
   "date": "2026-12-13",
   "flag": false,
   "home": "Atlético Madrid",
-  "logged_at": "2026-12-06T01:13Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 16,
-  "pa": 0.1171,
-  "pd": 0.1791,
-  "ph": 0.7038,
+  "pa": 0.1316,
+  "pd": 0.1852,
+  "ph": 0.6832,
   "shown": "2-0"
  },
  "CA Osasuna|Athletic Club": {
@@ -460,11 +460,11 @@
   "date": "2026-12-13",
   "flag": false,
   "home": "Málaga CF",
-  "logged_at": "2026-12-06T01:13Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 16,
-  "pa": 0.7991,
-  "pd": 0.1218,
-  "ph": 0.0791,
+  "pa": 0.798,
+  "pd": 0.1224,
+  "ph": 0.0796,
   "shown": "0-3"
  },
  "Málaga CF|Racing Santander": {
@@ -592,11 +592,11 @@
   "date": "2026-12-13",
   "flag": false,
   "home": "Real Betis",
-  "logged_at": "2026-12-06T01:13Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 16,
-  "pa": 0.1691,
-  "pd": 0.1998,
-  "ph": 0.6311,
+  "pa": 0.1588,
+  "pd": 0.1888,
+  "ph": 0.6524,
   "shown": "2-1"
  },
  "Real Betis|Rayo Vallecano": {
@@ -652,11 +652,11 @@
   "date": "2026-12-13",
   "flag": false,
   "home": "Real Sociedad",
-  "logged_at": "2026-12-06T17:45Z",
+  "logged_at": "2026-12-06T23:39Z",
   "md": 16,
-  "pa": 0.2424,
-  "pd": 0.2534,
-  "ph": 0.5042,
+  "pa": 0.2269,
+  "pd": 0.247,
+  "ph": 0.5261,
   "shown": "1-0"
  },
  "Real Sociedad|Levante UD": {

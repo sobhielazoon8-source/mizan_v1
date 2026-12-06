@@ -340,11 +340,11 @@
   "date": "2026-12-12",
   "flag": true,
   "home": "OGC Nice",
-  "logged_at": "2026-12-06T08:58Z",
+  "logged_at": "2026-12-06T23:40Z",
   "md": 14,
-  "pa": 0.3685,
-  "pd": 0.2578,
-  "ph": 0.3737,
+  "pa": 0.3704,
+  "pd": 0.2596,
+  "ph": 0.37,
   "shown": "1-1"
  },
  "OGC Nice|Stade Rennais FC 1901": {
@@ -382,6 +382,18 @@
   "pd": 0.1767,
   "ph": 0.7088,
   "shown": "2-0"
+ },
+ "Olympique Lyonnais|Olympique de Marseille": {
+  "away": "Olympique de Marseille",
+  "date": "2026-12-13",
+  "flag": false,
+  "home": "Olympique Lyonnais",
+  "logged_at": "2026-12-06T23:40Z",
+  "md": 14,
+  "pa": 0.2904,
+  "pd": 0.2466,
+  "ph": 0.463,
+  "shown": "2-1"
  },
  "Olympique de Marseille|Le Havre AC": {
   "away": "Le Havre AC",
@@ -604,11 +616,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Stade Brestois 29",
-  "logged_at": "2026-12-06T17:45Z",
+  "logged_at": "2026-12-06T23:40Z",
   "md": 14,
-  "pa": 0.1494,
-  "pd": 0.1958,
-  "ph": 0.6548,
+  "pa": 0.1515,
+  "pd": 0.1949,
+  "ph": 0.6536,
   "shown": "2-0"
  },
  "Stade Brestois 29|Olympique Lyonnais": {
@@ -640,11 +652,11 @@
   "date": "2026-12-12",
   "flag": false,
   "home": "Stade Rennais FC 1901",
-  "logged_at": "2026-12-06T08:58Z",
+  "logged_at": "2026-12-06T23:40Z",
   "md": 14,
-  "pa": 0.3203,
-  "pd": 0.2396,
-  "ph": 0.4401,
+  "pa": 0.3161,
+  "pd": 0.2369,
+  "ph": 0.447,
   "shown": "2-1"
  },
  "Stade Rennais FC 1901|Lille OSC": {
