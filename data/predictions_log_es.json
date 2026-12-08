@@ -256,11 +256,11 @@
   "date": "2026-12-13",
   "flag": true,
   "home": "Elche CF",
-  "logged_at": "2026-12-06T17:45Z",
+  "logged_at": "2026-12-08T05:13Z",
   "md": 16,
-  "pa": 0.3222,
-  "pd": 0.2584,
-  "ph": 0.4194,
+  "pa": 0.3412,
+  "pd": 0.2568,
+  "ph": 0.4021,
   "shown": "1-1"
  },
  "Elche CF|Valencia CF": {
@@ -460,11 +460,11 @@
   "date": "2026-12-13",
   "flag": false,
   "home": "Málaga CF",
-  "logged_at": "2026-12-06T23:39Z",
+  "logged_at": "2026-12-08T05:13Z",
   "md": 16,
-  "pa": 0.798,
-  "pd": 0.1224,
-  "ph": 0.0796,
+  "pa": 0.8161,
+  "pd": 0.1125,
+  "ph": 0.0714,
   "shown": "0-3"
  },
  "Málaga CF|Racing Santander": {
