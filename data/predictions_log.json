@@ -11,6 +11,18 @@
   "ph": 0.4555,
   "shown": "1-0"
  },
+ "AFC Bournemouth|Coventry City FC": {
+  "away": "Coventry City FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "AFC Bournemouth",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.1625,
+  "pd": 0.2042,
+  "ph": 0.6333,
+  "shown": "2-0"
+ },
  "AFC Bournemouth|Hull City AFC": {
   "away": "Hull City AFC",
   "date": "2026-12-05",
@@ -94,6 +106,18 @@
   "pd": 0.2508,
   "ph": 0.5141,
   "shown": "1-0"
+ },
+ "Arsenal FC|Manchester United FC": {
+  "away": "Manchester United FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Arsenal FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.1146,
+  "pd": 0.1715,
+  "ph": 0.7139,
+  "shown": "2-0"
  },
  "Aston Villa FC|Crystal Palace FC": {
   "away": "Crystal Palace FC",
@@ -191,6 +215,18 @@
   "ph": 0.3521,
   "shown": "1-1"
  },
+ "Brentford FC|Newcastle United FC": {
+  "away": "Newcastle United FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Brentford FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.2136,
+  "pd": 0.2302,
+  "ph": 0.5562,
+  "shown": "2-1"
+ },
  "Brentford FC|Nottingham Forest FC": {
   "away": "Nottingham Forest FC",
   "date": "2026-10-31",
@@ -227,6 +263,18 @@
   "ph": 0.5878,
   "shown": "1-0"
  },
+ "Brighton & Hove Albion FC|Ipswich Town FC": {
+  "away": "Ipswich Town FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Brighton & Hove Albion FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.0961,
+  "pd": 0.1518,
+  "ph": 0.7522,
+  "shown": "2-0"
+ },
  "Brighton & Hove Albion FC|Newcastle United FC": {
   "away": "Newcastle United FC",
   "date": "2026-11-28",
@@ -237,6 +285,18 @@
   "pa": 0.1883,
   "pd": 0.2153,
   "ph": 0.5964,
+  "shown": "2-1"
+ },
+ "Chelsea FC|Aston Villa FC": {
+  "away": "Aston Villa FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Chelsea FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.277,
+  "pd": 0.2382,
+  "ph": 0.4848,
   "shown": "2-1"
  },
  "Chelsea FC|Crystal Palace FC": {
@@ -587,6 +647,18 @@
   "ph": 0.5657,
   "shown": "1-0"
  },
+ "Leeds United FC|Fulham FC": {
+  "away": "Fulham FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Leeds United FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.2289,
+  "pd": 0.2551,
+  "ph": 0.516,
+  "shown": "1-0"
+ },
  "Leeds United FC|Ipswich Town FC": {
   "away": "Ipswich Town FC",
   "date": "2026-12-05",
@@ -671,6 +743,18 @@
   "ph": 0.6876,
   "shown": "1-0"
  },
+ "Liverpool FC|Tottenham Hotspur FC": {
+  "away": "Tottenham Hotspur FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Liverpool FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.1786,
+  "pd": 0.2175,
+  "ph": 0.6039,
+  "shown": "1-0"
+ },
  "Manchester City FC|Brighton & Hove Albion FC": {
   "away": "Brighton & Hove Albion FC",
   "date": "2026-10-31",
@@ -705,6 +789,18 @@
   "pa": 0.1228,
   "pd": 0.1812,
   "ph": 0.696,
+  "shown": "2-0"
+ },
+ "Manchester City FC|Hull City AFC": {
+  "away": "Hull City AFC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Manchester City FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.1216,
+  "pd": 0.1751,
+  "ph": 0.7033,
   "shown": "2-0"
  },
  "Manchester City FC|Leeds United FC": {
@@ -839,6 +935,18 @@
   "ph": 0.4412,
   "shown": "1-0"
  },
+ "Nottingham Forest FC|Everton FC": {
+  "away": "Everton FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Nottingham Forest FC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.2606,
+  "pd": 0.2656,
+  "ph": 0.4738,
+  "shown": "1-0"
+ },
  "Nottingham Forest FC|Manchester City FC": {
   "away": "Manchester City FC",
   "date": "2026-11-07",
@@ -862,6 +970,18 @@
   "pd": 0.2607,
   "ph": 0.336,
   "shown": "1-1"
+ },
+ "Sunderland AFC|Crystal Palace FC": {
+  "away": "Crystal Palace FC",
+  "date": "2026-12-19",
+  "flag": false,
+  "home": "Sunderland AFC",
+  "logged_at": "2026-12-12T22:58Z",
+  "md": 16,
+  "pa": 0.2512,
+  "pd": 0.2521,
+  "ph": 0.4967,
+  "shown": "1-0"
  },
  "Sunderland AFC|Leeds United FC": {
   "away": "Leeds United FC",
