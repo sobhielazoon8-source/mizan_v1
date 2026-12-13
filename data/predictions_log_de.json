@@ -448,11 +448,11 @@
   "date": "2026-12-19",
   "flag": true,
   "home": "FC Schalke 04",
-  "logged_at": "2026-12-12T22:58Z",
+  "logged_at": "2026-12-13T09:57Z",
   "md": 14,
-  "pa": 0.3933,
-  "pd": 0.256,
-  "ph": 0.3507,
+  "pa": 0.3813,
+  "pd": 0.2552,
+  "ph": 0.3635,
   "shown": "1-1"
  },
  "FC Schalke 04|RB Leipzig": {
@@ -688,12 +688,12 @@
   "date": "2026-12-19",
   "flag": false,
   "home": "SV 07 Elversberg",
-  "logged_at": "2026-12-12T22:58Z",
+  "logged_at": "2026-12-13T09:57Z",
   "md": 14,
-  "pa": 0.2401,
-  "pd": 0.2387,
-  "ph": 0.5211,
-  "shown": "1-0"
+  "pa": 0.23,
+  "pd": 0.2343,
+  "ph": 0.5357,
+  "shown": "2-1"
  },
  "SV 07 Elversberg|SC Freiburg": {
   "away": "SC Freiburg",
