@@ -184,11 +184,11 @@
   "date": "2026-12-20",
   "flag": false,
   "home": "AS Roma",
-  "logged_at": "2026-12-14T01:40Z",
+  "logged_at": "2026-12-15T19:37Z",
   "md": 16,
-  "pa": 0.1976,
-  "pd": 0.2454,
-  "ph": 0.5571,
+  "pa": 0.1809,
+  "pd": 0.237,
+  "ph": 0.582,
   "shown": "2-1"
  },
  "AS Roma|US Sassuolo Calcio": {
@@ -256,11 +256,11 @@
   "date": "2026-12-20",
   "flag": true,
   "home": "Atalanta BC",
-  "logged_at": "2026-12-14T01:40Z",
+  "logged_at": "2026-12-15T19:37Z",
   "md": 16,
-  "pa": 0.3427,
-  "pd": 0.2881,
-  "ph": 0.3691,
+  "pa": 0.3262,
+  "pd": 0.2872,
+  "ph": 0.3866,
   "shown": "1-1"
  },
  "Bologna FC 1909|AC Monza": {
@@ -556,11 +556,11 @@
   "date": "2026-12-20",
   "flag": false,
   "home": "Genoa CFC",
-  "logged_at": "2026-12-13T09:57Z",
+  "logged_at": "2026-12-15T19:37Z",
   "md": 16,
-  "pa": 0.2413,
-  "pd": 0.2727,
-  "ph": 0.486,
+  "pa": 0.2555,
+  "pd": 0.2767,
+  "ph": 0.4679,
   "shown": "1-0"
  },
  "Genoa CFC|Venezia FC": {
@@ -1012,11 +1012,11 @@
   "date": "2026-12-20",
   "flag": true,
   "home": "Venezia FC",
-  "logged_at": "2026-12-13T09:57Z",
+  "logged_at": "2026-12-15T19:37Z",
   "md": 16,
-  "pa": 0.3205,
-  "pd": 0.2932,
-  "ph": 0.3863,
+  "pa": 0.3422,
+  "pd": 0.2948,
+  "ph": 0.3631,
   "shown": "1-1"
  },
  "Venezia FC|Bologna FC 1909": {

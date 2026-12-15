@@ -748,11 +748,11 @@
   "date": "2026-12-19",
   "flag": false,
   "home": "Liverpool FC",
-  "logged_at": "2026-12-15T12:55Z",
+  "logged_at": "2026-12-15T19:36Z",
   "md": 16,
-  "pa": 0.1716,
-  "pd": 0.2139,
-  "ph": 0.6145,
+  "pa": 0.1786,
+  "pd": 0.2175,
+  "ph": 0.6039,
   "shown": "1-0"
  },
  "Manchester City FC|Brighton & Hove Albion FC": {
@@ -796,11 +796,11 @@
   "date": "2026-12-19",
   "flag": false,
   "home": "Manchester City FC",
-  "logged_at": "2026-12-15T12:55Z",
+  "logged_at": "2026-12-15T19:36Z",
   "md": 16,
-  "pa": 0.1273,
-  "pd": 0.1802,
-  "ph": 0.6926,
+  "pa": 0.1216,
+  "pd": 0.1751,
+  "ph": 0.7033,
   "shown": "2-0"
  },
  "Manchester City FC|Leeds United FC": {
