@@ -160,11 +160,11 @@
   "date": "2026-12-20",
   "flag": false,
   "home": "Celta Vigo",
-  "logged_at": "2026-12-14T01:39Z",
+  "logged_at": "2026-12-16T09:13Z",
   "md": 17,
-  "pa": 0.4542,
-  "pd": 0.2552,
-  "ph": 0.2906,
+  "pa": 0.4525,
+  "pd": 0.2556,
+  "ph": 0.2919,
   "shown": "0-1"
  },
  "Celta Vigo|Levante UD": {
@@ -868,11 +868,11 @@
   "date": "2026-12-20",
   "flag": false,
   "home": "Valencia CF",
-  "logged_at": "2026-12-14T01:39Z",
+  "logged_at": "2026-12-16T09:13Z",
   "md": 17,
-  "pa": 0.2504,
-  "pd": 0.2615,
-  "ph": 0.4881,
+  "pa": 0.2492,
+  "pd": 0.2614,
+  "ph": 0.4894,
   "shown": "1-0"
  },
  "Valencia CF|Real Madrid": {
