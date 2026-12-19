@@ -155,6 +155,18 @@
   "ph": 0.5441,
   "shown": "1-0"
  },
+ "Aston Villa FC|Leeds United FC": {
+  "away": "Leeds United FC",
+  "date": "2026-12-26",
+  "flag": false,
+  "home": "Aston Villa FC",
+  "logged_at": "2026-12-19T15:29Z",
+  "md": 17,
+  "pa": 0.2383,
+  "pd": 0.2406,
+  "ph": 0.5211,
+  "shown": "1-0"
+ },
  "Aston Villa FC|Manchester City FC": {
   "away": "Manchester City FC",
   "date": "2026-10-24",
@@ -503,6 +515,18 @@
   "ph": 0.3212,
   "shown": "1-1"
  },
+ "Everton FC|Sunderland AFC": {
+  "away": "Sunderland AFC",
+  "date": "2026-12-26",
+  "flag": false,
+  "home": "Everton FC",
+  "logged_at": "2026-12-19T15:29Z",
+  "md": 17,
+  "pa": 0.2298,
+  "pd": 0.258,
+  "ph": 0.5122,
+  "shown": "1-0"
+ },
  "Fulham FC|AFC Bournemouth": {
   "away": "AFC Bournemouth",
   "date": "2026-11-28",
@@ -525,6 +549,18 @@
   "pa": 0.37,
   "pd": 0.2684,
   "ph": 0.3617,
+  "shown": "1-1"
+ },
+ "Fulham FC|Brighton & Hove Albion FC": {
+  "away": "Brighton & Hove Albion FC",
+  "date": "2026-12-26",
+  "flag": true,
+  "home": "Fulham FC",
+  "logged_at": "2026-12-19T15:29Z",
+  "md": 17,
+  "pa": 0.3975,
+  "pd": 0.2732,
+  "ph": 0.3293,
   "shown": "1-1"
  },
  "Fulham FC|Newcastle United FC": {
@@ -621,6 +657,18 @@
   "pa": 0.4725,
   "pd": 0.2452,
   "ph": 0.2823,
+  "shown": "1-2"
+ },
+ "Ipswich Town FC|Brentford FC": {
+  "away": "Brentford FC",
+  "date": "2026-12-26",
+  "flag": false,
+  "home": "Ipswich Town FC",
+  "logged_at": "2026-12-19T15:29Z",
+  "md": 17,
+  "pa": 0.5366,
+  "pd": 0.2322,
+  "ph": 0.2312,
   "shown": "1-2"
  },
  "Ipswich Town FC|Newcastle United FC": {
@@ -1018,6 +1066,18 @@
   "pd": 0.2709,
   "ph": 0.4266,
   "shown": "1-0"
+ },
+ "Tottenham Hotspur FC|AFC Bournemouth": {
+  "away": "AFC Bournemouth",
+  "date": "2026-12-26",
+  "flag": true,
+  "home": "Tottenham Hotspur FC",
+  "logged_at": "2026-12-19T15:29Z",
+  "md": 17,
+  "pa": 0.3481,
+  "pd": 0.2663,
+  "ph": 0.3857,
+  "shown": "1-1"
  },
  "Tottenham Hotspur FC|Arsenal FC": {
   "away": "Arsenal FC",
