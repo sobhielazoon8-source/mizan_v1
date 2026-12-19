@@ -616,11 +616,11 @@
   "date": "2026-12-26",
   "flag": true,
   "home": "Hull City AFC",
-  "logged_at": "2026-12-19T19:15Z",
+  "logged_at": "2026-12-19T22:17Z",
   "md": 17,
-  "pa": 0.389,
-  "pd": 0.265,
-  "ph": 0.3459,
+  "pa": 0.392,
+  "pd": 0.2647,
+  "ph": 0.3434,
   "shown": "1-1"
  },
  "Hull City AFC|Nottingham Forest FC": {
@@ -947,6 +947,18 @@
   "ph": 0.5,
   "shown": "1-0"
  },
+ "Newcastle United FC|Manchester City FC": {
+  "away": "Manchester City FC",
+  "date": "2026-12-26",
+  "flag": true,
+  "home": "Newcastle United FC",
+  "logged_at": "2026-12-19T22:17Z",
+  "md": 17,
+  "pa": 0.4244,
+  "pd": 0.2525,
+  "ph": 0.3231,
+  "shown": "1-1"
+ },
  "Newcastle United FC|Manchester United FC": {
   "away": "Manchester United FC",
   "date": "2026-12-02",
@@ -1084,11 +1096,11 @@
   "date": "2026-12-26",
   "flag": true,
   "home": "Tottenham Hotspur FC",
-  "logged_at": "2026-12-19T19:15Z",
+  "logged_at": "2026-12-19T22:17Z",
   "md": 17,
-  "pa": 0.3413,
-  "pd": 0.2669,
-  "ph": 0.3918,
+  "pa": 0.3441,
+  "pd": 0.2668,
+  "ph": 0.3891,
   "shown": "1-1"
  },
  "Tottenham Hotspur FC|Arsenal FC": {
