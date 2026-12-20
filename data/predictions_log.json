@@ -160,11 +160,11 @@
   "date": "2026-12-26",
   "flag": false,
   "home": "Aston Villa FC",
-  "logged_at": "2026-12-19T19:15Z",
+  "logged_at": "2026-12-20T06:16Z",
   "md": 17,
-  "pa": 0.2494,
-  "pd": 0.2434,
-  "ph": 0.5071,
+  "pa": 0.2383,
+  "pd": 0.2406,
+  "ph": 0.5211,
   "shown": "1-0"
  },
  "Aston Villa FC|Manchester City FC": {
@@ -556,11 +556,11 @@
   "date": "2026-12-26",
   "flag": true,
   "home": "Fulham FC",
-  "logged_at": "2026-12-19T19:15Z",
+  "logged_at": "2026-12-20T06:16Z",
   "md": 17,
-  "pa": 0.4113,
-  "pd": 0.2715,
-  "ph": 0.3172,
+  "pa": 0.3975,
+  "pd": 0.2732,
+  "ph": 0.3293,
   "shown": "1-1"
  },
  "Fulham FC|Newcastle United FC": {
@@ -616,11 +616,11 @@
   "date": "2026-12-26",
   "flag": true,
   "home": "Hull City AFC",
-  "logged_at": "2026-12-19T22:17Z",
+  "logged_at": "2026-12-20T06:16Z",
   "md": 17,
-  "pa": 0.392,
-  "pd": 0.2647,
-  "ph": 0.3434,
+  "pa": 0.3882,
+  "pd": 0.2651,
+  "ph": 0.3468,
   "shown": "1-1"
  },
  "Hull City AFC|Nottingham Forest FC": {
@@ -676,11 +676,11 @@
   "date": "2026-12-26",
   "flag": false,
   "home": "Ipswich Town FC",
-  "logged_at": "2026-12-19T15:29Z",
+  "logged_at": "2026-12-20T06:16Z",
   "md": 17,
-  "pa": 0.5366,
-  "pd": 0.2322,
-  "ph": 0.2312,
+  "pa": 0.5609,
+  "pd": 0.2265,
+  "ph": 0.2126,
   "shown": "1-2"
  },
  "Ipswich Town FC|Newcastle United FC": {
@@ -950,14 +950,14 @@
  "Newcastle United FC|Manchester City FC": {
   "away": "Manchester City FC",
   "date": "2026-12-26",
-  "flag": true,
+  "flag": false,
   "home": "Newcastle United FC",
-  "logged_at": "2026-12-19T22:17Z",
+  "logged_at": "2026-12-20T06:16Z",
   "md": 17,
-  "pa": 0.4244,
-  "pd": 0.2525,
-  "ph": 0.3231,
-  "shown": "1-1"
+  "pa": 0.4482,
+  "pd": 0.2511,
+  "ph": 0.3008,
+  "shown": "1-2"
  },
  "Newcastle United FC|Manchester United FC": {
   "away": "Manchester United FC",
@@ -1096,11 +1096,11 @@
   "date": "2026-12-26",
   "flag": true,
   "home": "Tottenham Hotspur FC",
-  "logged_at": "2026-12-19T22:17Z",
+  "logged_at": "2026-12-20T06:16Z",
   "md": 17,
-  "pa": 0.3441,
-  "pd": 0.2668,
-  "ph": 0.3891,
+  "pa": 0.3481,
+  "pd": 0.2663,
+  "ph": 0.3857,
   "shown": "1-1"
  },
  "Tottenham Hotspur FC|Arsenal FC": {
