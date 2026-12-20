@@ -383,6 +383,18 @@
   "ph": 0.3452,
   "shown": "1-1"
  },
+ "Coventry City FC|Chelsea FC": {
+  "away": "Chelsea FC",
+  "date": "2026-12-27",
+  "flag": false,
+  "home": "Coventry City FC",
+  "logged_at": "2026-12-20T17:29Z",
+  "md": 17,
+  "pa": 0.4279,
+  "pd": 0.2461,
+  "ph": 0.326,
+  "shown": "1-2"
+ },
  "Coventry City FC|Crystal Palace FC": {
   "away": "Crystal Palace FC",
   "date": "2026-11-21",
@@ -520,11 +532,11 @@
   "date": "2026-12-26",
   "flag": false,
   "home": "Everton FC",
-  "logged_at": "2026-12-19T15:29Z",
+  "logged_at": "2026-12-20T17:29Z",
   "md": 17,
-  "pa": 0.2298,
-  "pd": 0.258,
-  "ph": 0.5122,
+  "pa": 0.232,
+  "pd": 0.257,
+  "ph": 0.5109,
   "shown": "1-0"
  },
  "Fulham FC|AFC Bournemouth": {
@@ -556,11 +568,11 @@
   "date": "2026-12-26",
   "flag": true,
   "home": "Fulham FC",
-  "logged_at": "2026-12-20T12:37Z",
+  "logged_at": "2026-12-20T17:29Z",
   "md": 17,
-  "pa": 0.4113,
-  "pd": 0.2715,
-  "ph": 0.3172,
+  "pa": 0.4216,
+  "pd": 0.2699,
+  "ph": 0.3086,
   "shown": "1-1"
  },
  "Fulham FC|Newcastle United FC": {
@@ -676,11 +688,11 @@
   "date": "2026-12-26",
   "flag": false,
   "home": "Ipswich Town FC",
-  "logged_at": "2026-12-20T12:37Z",
+  "logged_at": "2026-12-20T17:29Z",
   "md": 17,
-  "pa": 0.5366,
-  "pd": 0.2322,
-  "ph": 0.2312,
+  "pa": 0.5482,
+  "pd": 0.2288,
+  "ph": 0.2231,
   "shown": "1-2"
  },
  "Ipswich Town FC|Newcastle United FC": {
@@ -921,6 +933,18 @@
   "pa": 0.2182,
   "pd": 0.2242,
   "ph": 0.5575,
+  "shown": "2-1"
+ },
+ "Manchester United FC|Nottingham Forest FC": {
+  "away": "Nottingham Forest FC",
+  "date": "2026-12-27",
+  "flag": false,
+  "home": "Manchester United FC",
+  "logged_at": "2026-12-20T17:29Z",
+  "md": 17,
+  "pa": 0.2854,
+  "pd": 0.2506,
+  "ph": 0.464,
   "shown": "2-1"
  },
  "Newcastle United FC|Arsenal FC": {
