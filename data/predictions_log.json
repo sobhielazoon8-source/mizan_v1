@@ -160,11 +160,11 @@
   "date": "2026-12-26",
   "flag": false,
   "home": "Aston Villa FC",
-  "logged_at": "2026-12-20T23:57Z",
+  "logged_at": "2026-12-22T02:44Z",
   "md": 17,
-  "pa": 0.2494,
-  "pd": 0.2434,
-  "ph": 0.5071,
+  "pa": 0.2364,
+  "pd": 0.2403,
+  "ph": 0.5233,
   "shown": "1-0"
  },
  "Aston Villa FC|Manchester City FC": {
@@ -388,11 +388,11 @@
   "date": "2026-12-27",
   "flag": false,
   "home": "Coventry City FC",
-  "logged_at": "2026-12-20T23:57Z",
+  "logged_at": "2026-12-22T02:44Z",
   "md": 17,
-  "pa": 0.4279,
-  "pd": 0.2461,
-  "ph": 0.326,
+  "pa": 0.4097,
+  "pd": 0.2483,
+  "ph": 0.342,
   "shown": "1-2"
  },
  "Coventry City FC|Crystal Palace FC": {
