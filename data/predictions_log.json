@@ -815,6 +815,18 @@
   "ph": 0.5657,
   "shown": "1-0"
  },
+ "Leeds United FC|Everton FC": {
+  "away": "Everton FC",
+  "date": "2027-01-01",
+  "flag": false,
+  "home": "Leeds United FC",
+  "logged_at": "2026-12-25T23:08Z",
+  "md": 19,
+  "pa": 0.2205,
+  "pd": 0.2504,
+  "ph": 0.5291,
+  "shown": "1-0"
+ },
  "Leeds United FC|Fulham FC": {
   "away": "Fulham FC",
   "date": "2026-12-19",
