@@ -83,6 +83,18 @@
   "ph": 0.4569,
   "shown": "1-0"
  },
+ "AS Monaco FC|OGC Nice": {
+  "away": "OGC Nice",
+  "date": "2027-01-02",
+  "flag": false,
+  "home": "AS Monaco FC",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.2064,
+  "pd": 0.2213,
+  "ph": 0.5723,
+  "shown": "2-1"
+ },
  "Angers SCO|FC Lorient": {
   "away": "FC Lorient",
   "date": "2026-10-25",
@@ -166,6 +178,30 @@
   "pd": 0.2457,
   "ph": 0.2492,
   "shown": "0-1"
+ },
+ "ES Troyes AC|Stade Rennais FC 1901": {
+  "away": "Stade Rennais FC 1901",
+  "date": "2027-01-02",
+  "flag": false,
+  "home": "ES Troyes AC",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.4861,
+  "pd": 0.2343,
+  "ph": 0.2796,
+  "shown": "1-2"
+ },
+ "FC Lorient|AJ Auxerre": {
+  "away": "AJ Auxerre",
+  "date": "2027-01-02",
+  "flag": false,
+  "home": "FC Lorient",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.2034,
+  "pd": 0.2401,
+  "ph": 0.5565,
+  "shown": "1-0"
  },
  "FC Lorient|Lille OSC": {
   "away": "Lille OSC",
@@ -275,6 +311,18 @@
   "ph": 0.3,
   "shown": "0-1"
  },
+ "Le Mans FC|Olympique Lyonnais": {
+  "away": "Olympique Lyonnais",
+  "date": "2027-01-02",
+  "flag": true,
+  "home": "Le Mans FC",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.4034,
+  "pd": 0.2607,
+  "ph": 0.3359,
+  "shown": "1-1"
+ },
  "Lille OSC|AJ Auxerre": {
   "away": "AJ Auxerre",
   "date": "2026-12-05",
@@ -297,6 +345,18 @@
   "pa": 0.2452,
   "pd": 0.2573,
   "ph": 0.4975,
+  "shown": "1-0"
+ },
+ "Lille OSC|RC Strasbourg Alsace": {
+  "away": "RC Strasbourg Alsace",
+  "date": "2027-01-02",
+  "flag": false,
+  "home": "Lille OSC",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.207,
+  "pd": 0.2334,
+  "ph": 0.5596,
   "shown": "1-0"
  },
  "Lille OSC|Racing Club de Lens": {
@@ -467,6 +527,18 @@
   "ph": 0.6722,
   "shown": "1-0"
  },
+ "Paris FC|Le Havre AC": {
+  "away": "Le Havre AC",
+  "date": "2027-01-02",
+  "flag": false,
+  "home": "Paris FC",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.1487,
+  "pd": 0.2048,
+  "ph": 0.6465,
+  "shown": "1-0"
+ },
  "Paris FC|Le Mans FC": {
   "away": "Le Mans FC",
   "date": "2026-12-05",
@@ -635,6 +707,18 @@
   "ph": 0.3535,
   "shown": "1-1"
  },
+ "Stade Brestois 29|Olympique de Marseille": {
+  "away": "Olympique de Marseille",
+  "date": "2027-01-02",
+  "flag": true,
+  "home": "Stade Brestois 29",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.3891,
+  "pd": 0.2519,
+  "ph": 0.3591,
+  "shown": "1-1"
+ },
  "Stade Brestois 29|Paris FC": {
   "away": "Paris FC",
   "date": "2026-11-27",
@@ -694,6 +778,18 @@
   "pd": 0.2298,
   "ph": 0.5152,
   "shown": "2-1"
+ },
+ "Toulouse FC|Angers SCO": {
+  "away": "Angers SCO",
+  "date": "2027-01-02",
+  "flag": false,
+  "home": "Toulouse FC",
+  "logged_at": "2026-12-26T02:57Z",
+  "md": 15,
+  "pa": 0.1441,
+  "pd": 0.2032,
+  "ph": 0.6526,
+  "shown": "1-0"
  },
  "Toulouse FC|ES Troyes AC": {
   "away": "ES Troyes AC",
