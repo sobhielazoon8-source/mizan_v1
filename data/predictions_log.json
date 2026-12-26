@@ -628,11 +628,11 @@
   "date": "2026-12-29",
   "flag": false,
   "home": "Everton FC",
-  "logged_at": "2026-12-26T19:56Z",
+  "logged_at": "2026-12-26T23:27Z",
   "md": 18,
-  "pa": 0.52,
-  "pd": 0.2439,
-  "ph": 0.2361,
+  "pa": 0.5273,
+  "pd": 0.2418,
+  "ph": 0.2308,
   "shown": "0-1"
  },
  "Everton FC|Sunderland AFC": {
@@ -1180,11 +1180,11 @@
   "date": "2026-12-30",
   "flag": false,
   "home": "Newcastle United FC",
-  "logged_at": "2026-12-24T00:27Z",
+  "logged_at": "2026-12-26T23:27Z",
   "md": 18,
-  "pa": 0.2328,
-  "pd": 0.2412,
-  "ph": 0.526,
+  "pa": 0.2382,
+  "pd": 0.2432,
+  "ph": 0.5186,
   "shown": "1-0"
  },
  "Newcastle United FC|Sunderland AFC": {
