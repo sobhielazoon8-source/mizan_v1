@@ -167,6 +167,18 @@
   "ph": 0.2922,
   "shown": "0-1"
  },
+ "Celta Vigo|Deportivo La Coruña": {
+  "away": "Deportivo La Coruña",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Celta Vigo",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.2346,
+  "pd": 0.2494,
+  "ph": 0.516,
+  "shown": "1-0"
+ },
  "Celta Vigo|Levante UD": {
   "away": "Levante UD",
   "date": "2026-11-08",
@@ -359,6 +371,18 @@
   "ph": 0.4625,
   "shown": "1-0"
  },
+ "Espanyol|FC Barcelona": {
+  "away": "FC Barcelona",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Espanyol",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.7013,
+  "pd": 0.1708,
+  "ph": 0.1278,
+  "shown": "1-2"
+ },
  "Espanyol|Getafe CF": {
   "away": "Getafe CF",
   "date": "2026-11-29",
@@ -527,6 +551,18 @@
   "ph": 0.4983,
   "shown": "2-1"
  },
+ "Levante UD|Valencia CF": {
+  "away": "Valencia CF",
+  "date": "2027-01-03",
+  "flag": true,
+  "home": "Levante UD",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.3122,
+  "pd": 0.2587,
+  "ph": 0.4291,
+  "shown": "1-1"
+ },
  "Málaga CF|Athletic Club": {
   "away": "Athletic Club",
   "date": "2026-11-29",
@@ -537,6 +573,18 @@
   "pa": 0.3962,
   "pd": 0.2748,
   "ph": 0.329,
+  "shown": "1-1"
+ },
+ "Málaga CF|Elche CF": {
+  "away": "Elche CF",
+  "date": "2027-01-03",
+  "flag": true,
+  "home": "Málaga CF",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.3536,
+  "pd": 0.2609,
+  "ph": 0.3854,
   "shown": "1-1"
  },
  "Málaga CF|FC Barcelona": {
@@ -562,6 +610,18 @@
   "pd": 0.2543,
   "ph": 0.4332,
   "shown": "2-1"
+ },
+ "Racing Santander|Athletic Club": {
+  "away": "Athletic Club",
+  "date": "2027-01-03",
+  "flag": true,
+  "home": "Racing Santander",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.382,
+  "pd": 0.2549,
+  "ph": 0.3631,
+  "shown": "1-1"
  },
  "Racing Santander|Deportivo La Coruña": {
   "away": "Deportivo La Coruña",
@@ -610,6 +670,18 @@
   "pd": 0.2448,
   "ph": 0.4016,
   "shown": "2-1"
+ },
+ "Rayo Vallecano|Atlético Madrid": {
+  "away": "Atlético Madrid",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Rayo Vallecano",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.4997,
+  "pd": 0.2468,
+  "ph": 0.2535,
+  "shown": "0-1"
  },
  "Rayo Vallecano|Celta Vigo": {
   "away": "Celta Vigo",
@@ -670,6 +742,18 @@
   "pd": 0.2584,
   "ph": 0.4949,
   "shown": "1-0"
+ },
+ "Real Betis|Deportivo Alavés": {
+  "away": "Deportivo Alavés",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Real Betis",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.2012,
+  "pd": 0.2205,
+  "ph": 0.5783,
+  "shown": "2-1"
  },
  "Real Betis|Málaga CF": {
   "away": "Málaga CF",
@@ -742,6 +826,30 @@
   "pd": 0.1355,
   "ph": 0.7838,
   "shown": "2-0"
+ },
+ "Real Madrid|Getafe CF": {
+  "away": "Getafe CF",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Real Madrid",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.0608,
+  "pd": 0.1255,
+  "ph": 0.8136,
+  "shown": "2-0"
+ },
+ "Real Sociedad|CA Osasuna": {
+  "away": "CA Osasuna",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Real Sociedad",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.2278,
+  "pd": 0.2294,
+  "ph": 0.5428,
+  "shown": "2-1"
  },
  "Real Sociedad|Getafe CF": {
   "away": "Getafe CF",
@@ -945,6 +1053,18 @@
   "pa": 0.1673,
   "pd": 0.1931,
   "ph": 0.6396,
+  "shown": "2-1"
+ },
+ "Villarreal CF|Sevilla FC": {
+  "away": "Sevilla FC",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Villarreal CF",
+  "logged_at": "2026-12-27T02:45Z",
+  "md": 18,
+  "pa": 0.1829,
+  "pd": 0.2073,
+  "ph": 0.6098,
   "shown": "2-1"
  }
 }
