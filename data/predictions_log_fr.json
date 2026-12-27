@@ -671,6 +671,18 @@
   "ph": 0.5761,
   "shown": "1-0"
  },
+ "Racing Club de Lens|Paris Saint-Germain FC": {
+  "away": "Paris Saint-Germain FC",
+  "date": "2027-01-03",
+  "flag": false,
+  "home": "Racing Club de Lens",
+  "logged_at": "2026-12-27T21:00Z",
+  "md": 15,
+  "pa": 0.4498,
+  "pd": 0.2501,
+  "ph": 0.3001,
+  "shown": "1-2"
+ },
  "Racing Club de Lens|Toulouse FC": {
   "away": "Toulouse FC",
   "date": "2026-11-21",
