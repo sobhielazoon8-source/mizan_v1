@@ -1211,6 +1211,18 @@
   "ph": 0.5575,
   "shown": "2-1"
  },
+ "Manchester United FC|Newcastle United FC": {
+  "away": "Newcastle United FC",
+  "date": "2027-01-07",
+  "flag": false,
+  "home": "Manchester United FC",
+  "logged_at": "2026-12-31T20:56Z",
+  "md": 20,
+  "pa": 0.3057,
+  "pd": 0.2452,
+  "ph": 0.449,
+  "shown": "2-1"
+ },
  "Manchester United FC|Nottingham Forest FC": {
   "away": "Nottingham Forest FC",
   "date": "2026-12-27",
