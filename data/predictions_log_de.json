@@ -35,6 +35,18 @@
   "ph": 0.2433,
   "shown": "1-2"
  },
+ "1. FC Köln|SC Freiburg": {
+  "away": "SC Freiburg",
+  "date": "2027-01-09",
+  "flag": true,
+  "home": "1. FC Köln",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.4145,
+  "pd": 0.2543,
+  "ph": 0.3312,
+  "shown": "1-1"
+ },
  "1. FC Köln|SV 07 Elversberg": {
   "away": "SV 07 Elversberg",
   "date": "2026-11-28",
@@ -203,6 +215,18 @@
   "ph": 0.5305,
   "shown": "2-1"
  },
+ "Borussia Dortmund|1. FSV Mainz 05": {
+  "away": "1. FSV Mainz 05",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "Borussia Dortmund",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.1547,
+  "pd": 0.1925,
+  "ph": 0.6528,
+  "shown": "2-1"
+ },
  "Borussia Dortmund|Bayer 04 Leverkusen": {
   "away": "Bayer 04 Leverkusen",
   "date": "2026-11-29",
@@ -275,6 +299,18 @@
   "ph": 0.3537,
   "shown": "1-2"
  },
+ "Borussia Mönchengladbach|FC Bayern München": {
+  "away": "FC Bayern München",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "Borussia Mönchengladbach",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.7202,
+  "pd": 0.1576,
+  "ph": 0.1222,
+  "shown": "1-2"
+ },
  "Borussia Mönchengladbach|SC Paderborn 07": {
   "away": "SC Paderborn 07",
   "date": "2026-10-31",
@@ -285,6 +321,18 @@
   "pa": 0.2519,
   "pd": 0.2391,
   "ph": 0.509,
+  "shown": "2-1"
+ },
+ "Eintracht Frankfurt|FC Schalke 04": {
+  "away": "FC Schalke 04",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "Eintracht Frankfurt",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.1691,
+  "pd": 0.2012,
+  "ph": 0.6297,
   "shown": "2-1"
  },
  "Eintracht Frankfurt|Hamburger SV": {
@@ -479,6 +527,18 @@
   "ph": 0.2096,
   "shown": "1-2"
  },
+ "Hamburger SV|Bayer 04 Leverkusen": {
+  "away": "Bayer 04 Leverkusen",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "Hamburger SV",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.5978,
+  "pd": 0.2133,
+  "ph": 0.1889,
+  "shown": "1-2"
+ },
  "Hamburger SV|Borussia Mönchengladbach": {
   "away": "Borussia Mönchengladbach",
   "date": "2026-11-06",
@@ -659,6 +719,18 @@
   "ph": 0.4073,
   "shown": "1-1"
  },
+ "SC Paderborn 07|RB Leipzig": {
+  "away": "RB Leipzig",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "SC Paderborn 07",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.5658,
+  "pd": 0.2176,
+  "ph": 0.2166,
+  "shown": "1-2"
+ },
  "SC Paderborn 07|SV 07 Elversberg": {
   "away": "SV 07 Elversberg",
   "date": "2026-12-12",
@@ -718,6 +790,18 @@
   "pd": 0.2413,
   "ph": 0.299,
   "shown": "1-2"
+ },
+ "SV Werder Bremen|1. FC Union Berlin": {
+  "away": "1. FC Union Berlin",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "SV Werder Bremen",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.2227,
+  "pd": 0.2328,
+  "ph": 0.5446,
+  "shown": "2-1"
  },
  "SV Werder Bremen|Bayer 04 Leverkusen": {
   "away": "Bayer 04 Leverkusen",
@@ -815,6 +899,18 @@
   "ph": 0.6203,
   "shown": "2-1"
  },
+ "TSG 1899 Hoffenheim|SV 07 Elversberg": {
+  "away": "SV 07 Elversberg",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "TSG 1899 Hoffenheim",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.2603,
+  "pd": 0.2265,
+  "ph": 0.5132,
+  "shown": "2-1"
+ },
  "VfB Stuttgart|1. FC Union Berlin": {
   "away": "1. FC Union Berlin",
   "date": "2026-12-12",
@@ -837,6 +933,18 @@
   "pa": 0.2244,
   "pd": 0.2141,
   "ph": 0.5614,
+  "shown": "2-1"
+ },
+ "VfB Stuttgart|FC Augsburg": {
+  "away": "FC Augsburg",
+  "date": "2027-01-09",
+  "flag": false,
+  "home": "VfB Stuttgart",
+  "logged_at": "2027-01-02T02:01Z",
+  "md": 15,
+  "pa": 0.2227,
+  "pd": 0.2139,
+  "ph": 0.5635,
   "shown": "2-1"
  },
  "VfB Stuttgart|SV Werder Bremen": {

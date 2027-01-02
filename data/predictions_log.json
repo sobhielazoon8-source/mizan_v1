@@ -640,11 +640,11 @@
   "date": "2027-01-05",
   "flag": true,
   "home": "Everton FC",
-  "logged_at": "2026-12-31T02:49Z",
+  "logged_at": "2027-01-02T02:01Z",
   "md": 20,
-  "pa": 0.3842,
-  "pd": 0.2622,
-  "ph": 0.3536,
+  "pa": 0.3935,
+  "pd": 0.2606,
+  "ph": 0.3459,
   "shown": "1-1"
  },
  "Everton FC|Coventry City FC": {
@@ -988,11 +988,11 @@
   "date": "2027-01-06",
   "flag": true,
   "home": "Leeds United FC",
-  "logged_at": "2026-12-30T22:12Z",
+  "logged_at": "2027-01-02T02:01Z",
   "md": 20,
-  "pa": 0.4165,
-  "pd": 0.2625,
-  "ph": 0.321,
+  "pa": 0.4085,
+  "pd": 0.2621,
+  "ph": 0.3294,
   "shown": "1-1"
  },
  "Leeds United FC|Tottenham Hotspur FC": {
