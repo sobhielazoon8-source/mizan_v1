@@ -316,11 +316,11 @@
   "date": "2027-01-05",
   "flag": false,
   "home": "Brighton & Hove Albion FC",
-  "logged_at": "2026-12-30T22:12Z",
+  "logged_at": "2027-01-02T16:11Z",
   "md": 20,
-  "pa": 0.2072,
-  "pd": 0.2357,
-  "ph": 0.5571,
+  "pa": 0.2019,
+  "pd": 0.2311,
+  "ph": 0.567,
   "shown": "1-0"
  },
  "Brighton & Hove Albion FC|Brentford FC": {
@@ -1216,11 +1216,11 @@
   "date": "2027-01-07",
   "flag": false,
   "home": "Manchester United FC",
-  "logged_at": "2026-12-31T20:56Z",
+  "logged_at": "2027-01-02T16:11Z",
   "md": 20,
-  "pa": 0.3057,
-  "pd": 0.2452,
-  "ph": 0.449,
+  "pa": 0.3128,
+  "pd": 0.2444,
+  "ph": 0.4428,
   "shown": "2-1"
  },
  "Manchester United FC|Nottingham Forest FC": {

@@ -4,12 +4,12 @@
   "date": "2027-01-06",
   "flag": false,
   "home": "AC Milan",
-  "logged_at": "2026-12-30T06:41Z",
+  "logged_at": "2027-01-02T16:12Z",
   "md": 18,
-  "pa": 0.1164,
-  "pd": 0.1857,
-  "ph": 0.6979,
-  "shown": "2-0"
+  "pa": 0.1341,
+  "pd": 0.1974,
+  "ph": 0.6684,
+  "shown": "2-1"
  },
  "AC Milan|Bologna FC 1909": {
   "away": "Bologna FC 1909",
@@ -652,11 +652,11 @@
   "date": "2027-01-06",
   "flag": false,
   "home": "Genoa CFC",
-  "logged_at": "2026-12-30T06:41Z",
+  "logged_at": "2027-01-02T16:12Z",
   "md": 18,
-  "pa": 0.2788,
-  "pd": 0.2793,
-  "ph": 0.4419,
+  "pa": 0.2876,
+  "pd": 0.2802,
+  "ph": 0.4322,
   "shown": "1-0"
  },
  "Genoa CFC|Juventus FC": {
@@ -736,11 +736,11 @@
   "date": "2027-01-06",
   "flag": false,
   "home": "Juventus FC",
-  "logged_at": "2026-12-30T06:41Z",
+  "logged_at": "2027-01-02T16:12Z",
   "md": 18,
-  "pa": 0.1464,
-  "pd": 0.2185,
-  "ph": 0.6352,
+  "pa": 0.1488,
+  "pd": 0.22,
+  "ph": 0.6312,
   "shown": "2-0"
  },
  "Juventus FC|Udinese Calcio": {
@@ -866,14 +866,14 @@
  "SS Lazio|FC Internazionale Milano": {
   "away": "FC Internazionale Milano",
   "date": "2027-01-06",
-  "flag": true,
+  "flag": false,
   "home": "SS Lazio",
-  "logged_at": "2026-12-30T06:41Z",
+  "logged_at": "2027-01-02T16:12Z",
   "md": 18,
-  "pa": 0.4123,
-  "pd": 0.2558,
-  "ph": 0.3319,
-  "shown": "2-2"
+  "pa": 0.4569,
+  "pd": 0.248,
+  "ph": 0.2951,
+  "shown": "1-2"
  },
  "SS Lazio|Parma Calcio 1913": {
   "away": "Parma Calcio 1913",
@@ -928,11 +928,11 @@
   "date": "2027-01-06",
   "flag": false,
   "home": "SSC Napoli",
-  "logged_at": "2026-12-30T06:41Z",
+  "logged_at": "2027-01-02T16:12Z",
   "md": 18,
-  "pa": 0.1355,
-  "pd": 0.2307,
-  "ph": 0.6338,
+  "pa": 0.1403,
+  "pd": 0.2338,
+  "ph": 0.6259,
   "shown": "1-0"
  },
  "SSC Napoli|SS Lazio": {
@@ -1252,11 +1252,11 @@
   "date": "2027-01-06",
   "flag": false,
   "home": "Venezia FC",
-  "logged_at": "2026-12-30T06:41Z",
+  "logged_at": "2027-01-02T16:12Z",
   "md": 18,
-  "pa": 0.7171,
-  "pd": 0.1821,
-  "ph": 0.1008,
+  "pa": 0.722,
+  "pd": 0.1792,
+  "ph": 0.0987,
   "shown": "0-2"
  },
  "Venezia FC|Bologna FC 1909": {
